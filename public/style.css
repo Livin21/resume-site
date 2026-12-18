@@ -1034,6 +1034,82 @@ hr{
   border-color: rgb(31 31 31 / var(--tw-border-opacity, 1));
 }
 
+/* Figures: diagrams, tables and stat rows inside a post */
+
+.prose figure{
+  margin-top: 2.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.prose figcaption{
+  margin-top: 0.75rem;
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  font-size: 0.75rem;
+  line-height: 1rem;
+  line-height: 1.625;
+  --tw-text-opacity: 1;
+  color: rgb(115 115 115 / var(--tw-text-opacity, 1));
+}
+
+.prose .scroll-x{
+  overflow-x: auto;
+}
+
+.prose figure svg{
+  display: block;
+  height: auto;
+  width: 100%;
+}
+
+/* A diagram keeps a readable size on a phone and scrolls sideways instead of shrinking */
+
+.prose .scroll-x > svg {
+  min-width: 640px;
+}
+
+.prose table{
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+
+.prose th{
+  border-bottom-width: 1px;
+  --tw-border-opacity: 1;
+  border-color: rgb(42 42 42 / var(--tw-border-opacity, 1));
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+  padding-right: 1rem;
+  vertical-align: bottom;
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  font-size: 0.6875rem;
+  line-height: 1rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  --tw-text-opacity: 1;
+  color: rgb(115 115 115 / var(--tw-text-opacity, 1));
+}
+
+.prose td{
+  border-bottom-width: 1px;
+  --tw-border-opacity: 1;
+  border-color: rgb(31 31 31 / var(--tw-border-opacity, 1));
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+  padding-right: 1rem;
+  vertical-align: top;
+  --tw-text-opacity: 1;
+  color: rgb(163 163 163 / var(--tw-text-opacity, 1));
+}
+
+.prose td:first-child{
+  --tw-text-opacity: 1;
+  color: rgb(250 250 250 / var(--tw-text-opacity, 1));
+}
+
 .sr-only{
   position: absolute;
   width: 1px;
@@ -1076,6 +1152,10 @@ hr{
 
 .z-40{
   z-index: 40;
+}
+
+.col-span-2{
+  grid-column: span 2 / span 2;
 }
 
 .mb-1\.5{
@@ -1140,6 +1220,10 @@ hr{
 
 .mt-3{
   margin-top: 0.75rem;
+}
+
+.mt-4{
+  margin-top: 1rem;
 }
 
 .mt-5{
@@ -1419,6 +1503,11 @@ hr{
   border-color: rgb(31 31 31 / var(--tw-border-opacity, 1));
 }
 
+.border-line2{
+  --tw-border-opacity: 1;
+  border-color: rgb(42 42 42 / var(--tw-border-opacity, 1));
+}
+
 .bg-bg{
   --tw-bg-opacity: 1;
   background-color: rgb(10 10 10 / var(--tw-bg-opacity, 1));
@@ -1441,6 +1530,11 @@ hr{
 .bg-success{
   --tw-bg-opacity: 1;
   background-color: rgb(34 197 94 / var(--tw-bg-opacity, 1));
+}
+
+.bg-surface{
+  --tw-bg-opacity: 1;
+  background-color: rgb(17 17 17 / var(--tw-bg-opacity, 1));
 }
 
 .object-cover{
@@ -1542,6 +1636,11 @@ hr{
 
 .font-mono{
   font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+.text-2xl{
+  font-size: 1.5rem;
+  line-height: 2rem;
 }
 
 .text-2xs{
@@ -1801,6 +1900,10 @@ hr{
 }
 
 @media (min-width: 768px){
+  .md\:col-span-1{
+    grid-column: span 1 / span 1;
+  }
+
   .md\:mb-0{
     margin-bottom: 0px;
   }
@@ -1843,6 +1946,10 @@ hr{
 
   .md\:grid-cols-4{
     grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .md\:grid-cols-5{
+    grid-template-columns: repeat(5, minmax(0, 1fr));
   }
 
   .md\:grid-cols-\[160px_1fr\]{

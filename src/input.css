@@ -149,6 +149,36 @@
   .prose img {
     @apply rounded-md border border-line;
   }
+
+  /* Figures: diagrams, tables and stat rows inside a post */
+  .prose figure {
+    @apply my-10;
+  }
+  .prose figcaption {
+    @apply mt-3 font-mono text-xs text-subtle leading-relaxed;
+  }
+  .prose .scroll-x {
+    @apply overflow-x-auto;
+  }
+  .prose figure svg {
+    @apply block w-full h-auto;
+  }
+  /* A diagram keeps a readable size on a phone and scrolls sideways instead of shrinking */
+  .prose .scroll-x > svg {
+    min-width: 640px;
+  }
+  .prose table {
+    @apply w-full text-sm text-left border-collapse;
+  }
+  .prose th {
+    @apply font-mono text-2xs uppercase tracking-wider text-subtle font-normal py-2 pr-4 border-b border-line2 align-bottom;
+  }
+  .prose td {
+    @apply py-3 pr-4 border-b border-line align-top text-muted;
+  }
+  .prose td:first-child {
+    @apply text-fg;
+  }
 }
 
 /* Scrollbar */
