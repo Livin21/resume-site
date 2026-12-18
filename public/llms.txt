@@ -17,6 +17,7 @@
 ## Thoughts
 
 - [Index](https://livinmathew.com/thoughts/): Notes on production GenAI, multi-agent RAG, evaluation, serverless architecture
+- [My Claude Code sessions now restart themselves](https://livinmathew.com/thoughts/claude-code-sessions-restart-themselves.html)
 - [Kerala's demographics crisis: built on borrowed labor](https://livinmathew.com/thoughts/keralas-demographics-crisis.html)
 - [GitHub growth and Jevons paradox in software](https://livinmathew.com/thoughts/github-jevons-paradox.html)
 - [Handling AI agent iteration limits: a better UX pattern](https://livinmathew.com/thoughts/ai-agent-iteration-limits.html)
