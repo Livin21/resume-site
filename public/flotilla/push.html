@@ -136,7 +136,13 @@
     <li><strong>At most one "notification cap reached" notice per day,</strong> so you
         know when you've hit the ceiling instead of alerts silently vanishing.</li>
     <li>Heartbeats themselves don't count against any cap.</li>
-    <li><strong>Up to 10 paired devices</strong> per server.</li>
+    <li><strong>Up to 10 paired devices</strong> per Unraid pairing — every device that
+        scans the same pairing QR shares it, so they all keep working.</li>
+    <li><strong>Proxmox VE is one device per server.</strong> Setting up Proxmox push
+        creates a fresh pairing and re-points that server's single <code>flotilla</code>
+        webhook at it, so running setup from a second device takes over: the first device
+        stops receiving that server's alerts. Re-run setup on whichever device you want
+        the alerts on.</li>
   </ul>
 
   <h2>Contact</h2>
